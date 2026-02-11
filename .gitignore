@@ -1,0 +1,14 @@
+# Archivos temporales de Visual Studio
+.vs/
+*.vsidx
+*.user
+*.suo
+*.log
+
+# Carpetas de compilación
+bin/
+obj/
+
+# Configuración local
+appsettings.Development.json
+appsettings.*.secrets.json
